@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular Background -->
+  <circle cx="200" cy="180" r="160" fill="none" stroke="#7CB342" stroke-width="6"/>
+  <circle cx="200" cy="180" r="150" fill="none" stroke="#8BC34A" stroke-width="3"/>
+  
+  <!-- Hand -->
+  <path d="M120 220 Q130 210 140 215 L160 225 Q170 230 175 240 L180 260 Q175 270 165 275 L145 285 Q135 290 125 285 L105 275 Q95 270 100 260 L105 240 Q110 230 120 220 Z" fill="#8D6E63"/>
+  
+  <!-- Plant Stem -->
+  <rect x="195" y="200" width="10" height="60" fill="#8D6E63"/>
+  
+  <!-- Leaves -->
+  <ellipse cx="180" cy="150" rx="25" ry="15" fill="#7CB342" transform="rotate(-30 180 150)"/>
+  <ellipse cx="220" cy="140" rx="30" ry="18" fill="#8BC34A" transform="rotate(20 220 140)"/>
+  
+  <!-- Delivery Truck -->
+  <rect x="240" y="240" width="60" height="35" fill="#7CB342" rx="5"/>
+  <rect x="285" y="250" width="25" height="25" fill="#7CB342" rx="3"/>
+  <circle cx="255" cy="285" r="8" fill="#5D4037"/>
+  <circle cx="290" cy="285" r="8" fill="#5D4037"/>
+  <rect x="295" y="255" width="10" height="15" fill="white" rx="2"/>
+  
+  <!-- Speed Lines -->
+  <line x1="210" y1="245" x2="230" y2="245" stroke="#8D6E63" stroke-width="3" stroke-linecap="round"/>
+  <line x1="215" y1="255" x2="235" y2="255" stroke="#8D6E63" stroke-width="3" stroke-linecap="round"/>
+  <line x1="220" y1="265" x2="240" y2="265" stroke="#8D6E63" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Ground -->
+  <ellipse cx="200" cy="320" rx="140" ry="20" fill="#8D6E63"/>
+  
+  <!-- Text -->
+  <text x="200" y="400" font-family="Arial Black, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="#2E7D32">VURKSHA</text>
+  <text x="200" y="430" font-family="Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#8D6E63">FOR BENEFITS NOT FOR PROFITS</text>
+</svg>
